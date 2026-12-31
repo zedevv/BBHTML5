@@ -5,3 +5,5 @@ A quick and easy webport I did in a couple hours that ported Click The Bart from
   
 All assets and rewritten code directly from Uncanny Cat Golf 1.0.2  
 <sup> Fun little quick side project before delving in more complicated stuff lol </sup>
+
+[Playablle here ;)](https://zedevv.github.io/Bart-Bash/)
