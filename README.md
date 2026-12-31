@@ -1,4 +1,4 @@
-# Bart Bash rewritten in HTML  
+# Bart Bash rewritten in HTML5  
 A quick and easy webport I did in a couple hours that ported Click The Bart from Uncanny Cat Golf (Not the Newgrounds version) into HTML5.  
   
 All assets and rewritten code directly from Uncanny Cat Golf 1.0.2  
